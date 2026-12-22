@@ -1,0 +1,970 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>桃花岛影院_桃花岛影城在线选座购票_桃花岛私人影院</title>
+<meta name="description" content="桃花岛影院是桃花岛影城官方购票平台，提供IMAX影厅在线选座、激光放映、私人影院包场与会员日特惠，实时查看桃花岛影院排片与影城资讯。">
+<meta name="keywords" content="桃花岛影院,桃花岛影城,桃花岛影院在线选座,桃花岛私人影院,桃花岛影院排片">
+<meta name="author" content="桃花岛影院">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.taohuadao-cinema.example/">
+<meta property="og:title" content="桃花岛影院_桃花岛影城在线选座购票_桃花岛私人影院">
+<meta property="og:description" content="桃花岛影院官方购票平台，IMAX影厅、激光放映、私人影院包场与会员日特惠。">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_CN">
+<style>
+:root{
+  --brand:#3a2a72;
+  --brand-2:#5b46b8;
+  --accent:#e0578a;
+  --accent-soft:#f7cfe0;
+  --ink:#1d1b2a;
+  --ink-2:#4a4759;
+  --line:#e3e0ec;
+  --bg:#f7f6fb;
+  --bg-2:#ffffff;
+  --gold:#c9982f;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(58,42,114,.12);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.42vw + 14px,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,[tabindex]:focus-visible{
+  outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;
+}
+h1,h2,h3{line-height:1.3;color:var(--ink);margin:0 0 .6em}
+h1{font-size:clamp(1.7rem,3.4vw,2.7rem);font-weight:800;letter-spacing:.01em}
+h2{font-size:clamp(1.35rem,2.2vw,2rem);font-weight:800}
+h3{font-size:clamp(1.05rem,1.3vw,1.25rem);font-weight:700}
+p{margin:0 0 1em;color:var(--ink-2)}
+.wrap{width:min(100% - 2rem,var(--maxw));margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:999}
+.skip:focus{left:8px;top:8px}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.18rem;color:var(--brand);
+  letter-spacing:.02em;flex:0 0 auto;
+}
+.logo .mark{
+  width:38px;height:38px;border-radius:12px;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:1.05rem;
+  box-shadow:0 6px 16px rgba(224,87,138,.35);
+}
+.nav-toggle{
+  margin-left:auto;display:none;background:var(--bg-2);border:1px solid var(--line);
+  border-radius:10px;padding:.5rem .8rem;font-size:.95rem;color:var(--brand);
+  cursor:pointer;
+}
+.nav{margin-left:auto}
+.nav ul{display:flex;gap:.25rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.nav a{
+  display:block;padding:.5rem .85rem;border-radius:10px;color:var(--ink-2);
+  font-size:.95rem;font-weight:600;transition:background .2s,color .2s;
+}
+.nav a:hover{background:var(--accent-soft);color:var(--brand)}
+.nav a.is-active{background:var(--brand);color:#fff}
+
+/* Hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:
+    radial-gradient(900px 500px at 12% 8%,rgba(224,87,138,.55),transparent 60%),
+    radial-gradient(700px 480px at 88% 92%,rgba(91,70,184,.75),transparent 62%),
+    linear-gradient(150deg,#2b1f5c 0%,#3a2a72 46%,#4d2f6e 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background-image:radial-gradient(rgba(255,255,255,.14) 1px,transparent 1px);
+  background-size:26px 26px;opacity:.5;pointer-events:none;
+}
+.hero-inner{
+  position:relative;z-index:2;
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center;
+  padding:clamp(2.4rem,6vw,4.6rem) 0;
+}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);
+  padding:.3rem .85rem;border-radius:999px;font-size:.82rem;font-weight:600;
+  letter-spacing:.06em;margin-bottom:1rem;
+}
+.hero h1{color:#fff;text-shadow:0 4px 18px rgba(0,0,0,.22)}
+.hero p{color:rgba(255,255,255,.88);font-size:1.02rem;max-width:52ch}
+.hero-cta{display:flex;gap:.75rem;flex-wrap:wrap;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.8rem 1.5rem;border-radius:999px;font-weight:700;font-size:.96rem;
+  border:none;cursor:pointer;transition:transform .18s,box-shadow .18s,background .2s;
+  text-align:center;
+}
+.btn-primary{background:linear-gradient(135deg,var(--accent),#f0729f);color:#fff;box-shadow:0 10px 24px rgba(224,87,138,.4)}
+.btn-primary:hover{transform:translateY(-2px);color:#fff;box-shadow:0 14px 30px rgba(224,87,138,.5)}
+.btn-ghost{background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.45)}
+.btn-ghost:hover{background:rgba(255,255,255,.24);color:#fff;transform:translateY(-2px)}
+.hero-stats{display:flex;gap:1.75rem;flex-wrap:wrap;margin-top:1.8rem}
+.hero-stats div{min-width:88px}
+.hero-stats b{display:block;font-size:1.5rem;font-weight:800;color:#fff;line-height:1.2}
+.hero-stats span{font-size:.83rem;color:rgba(255,255,255,.72)}
+
+.hero-card{
+  background:rgba(255,255,255,.1);
+  border:1px solid rgba(255,255,255,.28);
+  border-radius:20px;padding:1.1rem;
+  backdrop-filter:blur(8px);
+  box-shadow:0 18px 40px rgba(20,12,45,.35);
+}
+.hero-card img{border-radius:14px;aspect-ratio:16/10;object-fit:cover;width:100%}
+.hero-card .cap{display:flex;justify-content:space-between;align-items:center;margin-top:.8rem;font-size:.88rem;color:rgba(255,255,255,.85)}
+.badge{
+  display:inline-block;padding:.15rem .6rem;border-radius:999px;font-size:.74rem;font-weight:700;
+  background:var(--gold);color:#2b1f10;letter-spacing:.04em;
+}
+
+/* Sections */
+section{padding:clamp(2.4rem,5vw,4rem) 0}
+.section-head{max-width:62ch;margin-bottom:1.8rem}
+.section-head p{font-size:1.02rem}
+.alt{background:var(--bg-2);border-block:1px solid var(--line)}
+
+/* Pills / filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin-bottom:1.4rem}
+.chip{
+  background:var(--bg-2);border:1px solid var(--line);border-radius:999px;
+  padding:.42rem 1.05rem;font-size:.88rem;font-weight:600;color:var(--ink-2);
+  cursor:pointer;transition:all .2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{
+  margin-left:auto;display:flex;align-items:center;gap:.5rem;
+  background:var(--bg-2);border:1px solid var(--line);border-radius:999px;padding:.35rem .5rem .35rem 1rem;
+  flex:1 1 220px;max-width:340px;
+}
+.search-box input{border:none;background:transparent;font:inherit;font-size:.9rem;color:var(--ink);flex:1;min-width:0;outline:none}
+.search-box button{border:none;background:var(--brand);color:#fff;border-radius:999px;padding:.35rem .9rem;font-size:.82rem;font-weight:700;cursor:pointer}
+.search-box button:hover{background:var(--accent)}
+
+/* Movie grid */
+.grid{display:grid;gap:1.3rem;grid-template-columns:repeat(auto-fill,minmax(240px,1fr))}
+.card{
+  background:var(--bg-2);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#d6cfe9}
+.card-media{position:relative;overflow:hidden;background:#e9e5f3}
+.card-media img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .4s ease}
+.card:hover .card-media img{transform:scale(1.06)}
+.card-media .rate{
+  position:absolute;right:.7rem;top:.7rem;background:rgba(29,27,42,.82);color:#ffd66e;
+  padding:.12rem .55rem;border-radius:8px;font-size:.8rem;font-weight:800;
+}
+.card-body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;flex:1;gap:.5rem}
+.card-body h3{margin:0;font-size:1.05rem}
+.card-body p{font-size:.9rem;margin:0;flex:1}
+.tags{display:flex;flex-wrap:wrap;gap:.35rem}
+.tag{font-size:.74rem;background:#f0ecfa;color:var(--brand);padding:.1rem .5rem;border-radius:6px;font-weight:600}
+.card-actions{display:flex;gap:.5rem;align-items:center;padding-top:.3rem;flex-wrap:wrap}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.3rem;
+  background:#f4f2fa;border:1px solid var(--line);border-radius:999px;
+  padding:.32rem .75rem;font-size:.8rem;font-weight:700;color:var(--ink-2);
+  cursor:pointer;transition:all .2s;
+}
+.icon-btn:hover{background:var(--accent-soft);border-color:var(--accent);color:var(--brand)}
+.icon-btn[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#fff}
+.meta-line{font-size:.8rem;color:#8a869c}
+
+/* Hall features */
+.feature-grid{display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+.feature{
+  background:var(--bg-2);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem 1.4rem;transition:transform .2s,box-shadow .2s;
+}
+.alt .feature{background:var(--bg)}
+.feature:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.feature .ico{
+  width:46px;height:46px;border-radius:13px;display:grid;place-items:center;
+  background:linear-gradient(135deg,#efe9ff,#fbe3ee);font-size:1.3rem;margin-bottom:.8rem;
+}
+.feature h3{margin-bottom:.45rem}
+.feature p{font-size:.92rem;margin:0}
+
+/* Two column editorial */
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:2.2rem;align-items:center}
+.split img{border-radius:18px;box-shadow:var(--shadow)}
+.list-clean{list-style:none;padding:0;margin:0}
+.list-clean li{
+  position:relative;padding-left:1.5rem;margin-bottom:.7rem;font-size:.95rem;color:var(--ink-2);
+}
+.list-clean li::before{
+  content:"";position:absolute;left:0;top:.62em;width:9px;height:9px;border-radius:3px;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+}
+
+/* Timeline / schedule table */
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:var(--bg-2)}
+table{border-collapse:collapse;width:100%;min-width:620px;font-size:.9rem}
+caption{text-align:left;padding:.9rem 1.1rem;font-weight:700;color:var(--brand);font-size:.98rem}
+th,td{padding:.75rem 1.1rem;text-align:left;border-bottom:1px solid var(--line)}
+th{background:#f2eefb;color:var(--brand);font-weight:700;font-size:.86rem;letter-spacing:.02em}
+tbody tr:last-child td{border-bottom:none}
+tbody tr:hover{background:#faf8ff}
+.status{font-weight:700;font-size:.82rem}
+.status.on{color:#1e7d54}
+.status.soon{color:#b57216}
+
+/* FAQ */
+.faq{display:grid;gap:.75rem;max-width:900px}
+.faq-item{background:var(--bg-2);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:none;font:inherit;
+  font-weight:700;color:var(--ink);padding:1rem 1.1rem;cursor:pointer;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:#faf8ff}
+.faq-q .plus{flex:0 0 auto;color:var(--accent);font-weight:800;transition:transform .25s}
+.faq-item.open .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem}
+.faq-item.open .faq-a{max-height:420px;padding-bottom:1rem}
+.faq-a p{font-size:.93rem;margin:0}
+
+/* News cards */
+.news{display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.news article{
+  background:var(--bg-2);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.25rem;display:flex;flex-direction:column;gap:.5rem;
+  transition:transform .2s,box-shadow .2s;
+}
+.news article:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.news time{font-size:.8rem;color:#8a869c;font-weight:600}
+.news h3{font-size:1rem;margin:0}
+.news p{font-size:.9rem;margin:0}
+
+/* CTA band */
+.cta-band{
+  background:linear-gradient(135deg,#33265f,#5b3c79 60%,#7a4472);
+  color:#fff;border-radius:22px;padding:clamp(1.8rem,4vw,2.8rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center;
+  box-shadow:0 18px 44px rgba(43,31,92,.3);
+}
+.cta-band h2{color:#fff}
+.cta-band p{color:rgba(255,255,255,.85);margin-bottom:0}
+.cta-actions{display:flex;gap:.7rem;flex-wrap:wrap;justify-content:flex-end}
+
+/* Footer */
+.site-footer{background:#231a4a;color:rgba(255,255,255,.78);padding:2.6rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:1.8rem}
+.site-footer h3{color:#fff;font-size:.98rem;margin-bottom:.7rem}
+.site-footer a{color:rgba(255,255,255,.78);font-size:.9rem}
+.site-footer a:hover{color:#ffd66e}
+.site-footer p{color:rgba(255,255,255,.65);font-size:.9rem}
+.footer-links{list-style:none;padding:0;margin:0;display:grid;gap:.4rem}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.16);margin-top:1.8rem;padding-top:1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;
+}
+
+/* Toast + back to top */
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.88rem;font-weight:600;opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:300;box-shadow:0 10px 26px rgba(0,0,0,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.3rem;width:46px;height:46px;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 22px rgba(58,42,114,.4);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:200;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px);background:var(--accent)}
+
+.empty{
+  grid-column:1/-1;text-align:center;padding:2.4rem 1rem;color:#8a869c;
+  border:1px dashed var(--line);border-radius:var(--radius);background:var(--bg-2);
+}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem}
+  .hero-card{order:-1;max-width:560px}
+  .split{grid-template-columns:1fr;gap:1.6rem}
+  .cta-band{grid-template-columns:1fr}
+  .cta-actions{justify-content:flex-start}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;align-items:center;gap:.4rem}
+  .nav{margin-left:0;flex:1 1 100%;display:none;border-top:1px solid var(--line);padding-top:.6rem}
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;gap:.15rem}
+  .nav a{padding:.6rem .8rem}
+  .search-box{max-width:none;margin-left:0;flex:1 1 100%}
+  .hero-stats{gap:1.1rem}
+  .footer-grid{grid-template-columns:1fr}
+  table{min-width:520px}
+}
+@media (max-width:480px){
+  .grid{grid-template-columns:1fr}
+  .btn{padding:.7rem 1.15rem;font-size:.9rem}
+  .card-actions{gap:.4rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header" id="top">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="桃花岛影院首页">
+      <span class="mark" aria-hidden="true">桃</span>
+      <span>桃花岛影院</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">
+      <span aria-hidden="true">☰</span> 菜单
+    </button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#repertoire" class="is-active">热映片单</a></li>
+        <li><a href="#halls">影厅特色</a></li>
+        <li><a href="#schedule">排片时刻</a></li>
+        <li><a href="#membership">会员权益</a></li>
+        <li><a href="#news">影城资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow">桃花岛影城 · 2026 冬季档</span>
+        <h1 id="heroTitle">桃花岛影院：把银幕搬进岛上的夜色</h1>
+        <p>桃花岛影院坐落于桃花岛核心商圈，拥有 8 个专业影厅、720 个舒适座椅与 1 间可容纳 12 人的私人影院包场空间。从 IMAX 巨幕到激光放映，从杜比全景声到童趣专区，桃花岛影城用一套完整的放映体系，让每一次观影都有清晰的画面、干净的色彩与恰到好处的声音层次。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#repertoire">查看今日片单</a>
+          <a class="btn btn-ghost" href="#schedule">查询排片时刻</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>8</b><span>专业影厅</span></div>
+          <div><b>720</b><span>舒适座椅</span></div>
+          <div><b>4K</b><span>激光放映</span></div>
+          <div><b>12</b><span>私人包场位</span></div>
+        </div>
+      </div>
+      <div class="hero-card">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=70" alt="桃花岛影院大堂LED大屏与检票口实景" width="900" height="562" loading="eager">
+        <div class="cap">
+          <span>桃花岛影院 · 主影厅夜间首映场</span>
+          <span class="badge">今日 6 场</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- REPERTOIRE -->
+  <section id="repertoire" class="alt" aria-labelledby="repertoireTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="repertoireTitle">桃花岛影院热映片单与在线选座</h2>
+        <p>桃花岛影城每日更新排片，支持在桃花岛影院官方网站查询场次、在线选座并查看余座提示。以下片单按类型与观众口碑整理，可点击标签筛选，或用搜索框输入片名、类型快速定位。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="片单筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="科幻" aria-pressed="false">科幻</button>
+        <button class="chip" data-filter="剧情" aria-pressed="false">剧情</button>
+        <button class="chip" data-filter="动画" aria-pressed="false">动画</button>
+        <button class="chip" data-filter="悬疑" aria-pressed="false">悬疑</button>
+        <label class="search-box">
+          <input type="search" id="movieSearch" placeholder="搜索片名或类型，如：深海" aria-label="搜索桃花岛影院片单">
+          <button type="button" id="searchBtn">搜索</button>
+        </label>
+      </div>
+
+      <div class="grid" id="movieGrid" aria-live="polite">
+        <article class="card" data-tags="科幻" data-title="深海回声 科幻">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=800&q=70" alt="桃花岛影院IMAX影厅放映科幻影片的场景" loading="lazy" width="800" height="500">
+            <span class="rate">9.2</span>
+          </div>
+          <div class="card-body">
+            <h3>深海回声</h3>
+            <div class="tags"><span class="tag">科幻</span><span class="tag">IMAX</span><span class="tag">全景声</span></div>
+            <p>一部关于深海声呐与记忆的硬核科幻。桃花岛影院为它安排了 IMAX 影厅每日四场，低频段落经杜比全景声调校后层次清晰。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">♥ 点赞 <span class="cnt">128</span></button>
+              <button class="icon-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+            <span class="meta-line">今日 10:20 / 13:40 / 19:15 / 22:00</span>
+          </div>
+        </article>
+
+        <article class="card" data-tags="剧情" data-title="岛上的一家邮局 剧情">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=800&q=70" alt="桃花岛影院2号厅座椅与银幕的观影氛围" loading="lazy" width="800" height="500">
+            <span class="rate">8.8</span>
+          </div>
+          <div class="card-body">
+            <h3>岛上的一家邮局</h3>
+            <div class="tags"><span class="tag">剧情</span><span class="tag">家庭</span><span class="tag">口碑</span></div>
+            <p>以海风与书信串起三代人的日常，适合周末下午场。桃花岛影城提供中文字幕与中文配音两个版本，排片在 3 号厅。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">♥ 点赞 <span class="cnt">96</span></button>
+              <button class="icon-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+            <span class="meta-line">今日 11:00 / 15:30 / 20:10</span>
+          </div>
+        </article>
+
+        <article class="card" data-tags="动画" data-title="云上小狐狸 动画">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1534809027769-b00d750a6bac?auto=format&fit=crop&w=800&q=70" alt="桃花岛影院亲子专场播放动画电影的明亮画面" loading="lazy" width="800" height="500">
+            <span class="rate">9.0</span>
+          </div>
+          <div class="card-body">
+            <h3>云上小狐狸</h3>
+            <div class="tags"><span class="tag">动画</span><span class="tag">亲子</span><span class="tag">2D</span></div>
+            <p>桃花岛影院亲子专区每周六上午开设动画专场，影厅亮度经过儿童友好调校，座椅加宽，方便家长陪同观看。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">♥ 点赞 <span class="cnt">142</span></button>
+              <button class="icon-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+            <span class="meta-line">今日 09:30 / 14:20 / 18:00</span>
+          </div>
+        </article>
+
+        <article class="card" data-tags="悬疑" data-title="第十三排观众 悬疑">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=800&q=70" alt="桃花岛影院暗场悬疑影片放映中的光影对比" loading="lazy" width="800" height="500">
+            <span class="rate">8.6</span>
+          </div>
+          <div class="card-body">
+            <h3>第十三排观众</h3>
+            <div class="tags"><span class="tag">悬疑</span><span class="tag">夜场</span><span class="tag">激光</span></div>
+            <p>暗部细节丰富，是检验放映机素质的片子。桃花岛影城激光厅在夜场保留更高对比度，黑位干净不糊。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">♥ 点赞 <span class="cnt">77</span></button>
+              <button class="icon-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+            <span class="meta-line">今日 20:40 / 23:05</span>
+          </div>
+        </article>
+
+        <article class="card" data-tags="科幻 动画" data-title="星海漂流记 科幻 动画">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1524985069026-dd778a71c7b4?auto=format&fit=crop&w=800&q=70" alt="桃花岛影院巨幕厅上映科幻动画电影的银幕画面" loading="lazy" width="800" height="500">
+            <span class="rate">8.9</span>
+          </div>
+          <div class="card-body">
+            <h3>星海漂流记</h3>
+            <div class="tags"><span class="tag">科幻</span><span class="tag">动画</span><span class="tag">巨幕</span></div>
+            <p>适合全家共同观看的宇宙冒险动画。桃花岛影院巨幕厅提供 3D 眼镜租借与免费防雾擦拭，检票口设快速通道。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">♥ 点赞 <span class="cnt">121</span></button>
+              <button class="icon-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+            <span class="meta-line">今日 12:30 / 17:25 / 21:40</span>
+          </div>
+        </article>
+
+        <article class="card" data-tags="剧情 悬疑" data-title="灯塔之下 剧情 悬疑">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=70" alt="桃花岛影院小厅放映文艺剧情片的柔和灯光" loading="lazy" width="800" height="500">
+            <span class="rate">8.4</span>
+          </div>
+          <div class="card-body">
+            <h3>灯塔之下</h3>
+            <div class="tags"><span class="tag">剧情</span><span class="tag">悬疑</span><span class="tag">小厅</span></div>
+            <p>节奏沉静的岛屿题材电影，桃花岛影院 6 号小厅仅设 46 座，适合喜欢安静观影环境的观众。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">♥ 点赞 <span class="cnt">63</span></button>
+              <button class="icon-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+            <span class="meta-line">今日 16:10 / 19:50</span>
+          </div>
+        </article>
+
+        <p class="empty" id="emptyTip" hidden>没有找到匹配的影片，请换个关键词试试。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- HALLS -->
+  <section id="halls" aria-labelledby="hallsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="hallsTitle">桃花岛影厅特色：从巨幕到私人影院</h2>
+        <p>桃花岛影院在硬件上做了分层配置：大银幕负责视效大片，中厅负责主流商业片，小厅负责文艺与点映，另外设置一间独立私人影院，满足包场、纪念日与小型观影会需求。</p>
+      </div>
+      <div class="feature-grid">
+        <div class="feature">
+          <div class="ico" aria-hidden="true">🎬</div>
+          <h3>IMAX 巨幕厅</h3>
+          <p>银幕宽 21 米，配备 12 声道全景声系统。高帧率影片可原生播放，座椅排距 1.2 米，后排视野无遮挡。桃花岛影院在此厅安排每日黄金场次。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">🔦</div>
+          <h3>4K 激光放映厅</h3>
+          <p>采用双机激光光源，亮度稳定，色彩一致性更好。暗场戏的黑位表现干净，适合悬疑与夜场影片，也是桃花岛影城的口碑影厅。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">🧸</div>
+          <h3>亲子动画专区</h3>
+          <p>每周六上午固定开设动画专场，观影灯保留微光，音量下调约 3 分贝，座椅支持儿童加高垫租借，家长可安心陪同。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">🛋️</div>
+          <h3>私人影院包场</h3>
+          <p>12 座独立空间，配可调节沙发与自定义片源库，支持提前选片、点单饮品与纪念日布置，是桃花岛影院包场服务中最受欢迎的一项。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">🎧</div>
+          <h3>无线辅助听音</h3>
+          <p>影厅提供无线辅助听音设备租借，音量可按个人遮挡情况调节，兼顾听力不便观众与外语原声影片的字幕阅读需求。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">🍿</div>
+          <h3>观影动线与小食</h3>
+          <p>检票口与卖品区分流设计，取票到入场步行不超过 40 秒。小食柜台提供现调饮品与无糖选择，支持扫码点单后到柜自取。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SCHEDULE + PROFILE SPLIT -->
+  <section class="alt" id="spotlight" aria-labelledby="spotlightTitle">
+    <div class="wrap">
+      <div class="split">
+        <div>
+          <h2 id="spotlightTitle">本周桃花岛影院重点场次推荐</h2>
+          <p>桃花岛影城每周二开设会员日，黄金场次票价下调，并开放提前 48 小时选座。周四晚间为影迷专场，安排经典修复片与导演专题放映，映前十分钟由影城放映员做简短的技术导览，内容包括画幅变化、版本差异与音轨说明。</p>
+          <p>为减少等待，影城在周末高峰时段启用双通道检票；北侧入口设自助取票机 6 台，南侧入口设会员专道。若遇满场，桃花岛影院会在场次前 15 分钟提示候补入场，建议提前到场。</p>
+          <ul class="list-clean">
+            <li><strong>会员日：</strong>每周二，普通厅票价下调，巨幕厅享折扣券。</li>
+            <li><strong>影迷专场：</strong>每周四 19:30，经典修复片与导演专题。</li>
+            <li><strong>亲子专场：</strong>每周六 09:30，动画影片与儿童友好亮度。</li>
+            <li><strong>包场服务：</strong>私人影院支持提前 7 天预约，可指定片单。</li>
+          </ul>
+        </div>
+        <figure style="margin:0">
+          <img src="https://images.unsplash.com/photo-1595769816263-9b910be24d5f?auto=format&fit=crop&w=900&q=70" alt="桃花岛影院影迷专场放映前的影厅全景与灯光" loading="lazy" width="900" height="600">
+          <figcaption style="font-size:.85rem;color:#8a869c;margin-top:.6rem">桃花岛影院 5 号厅，影迷专场映前十分钟。</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- SCHEDULE TABLE -->
+  <section id="schedule" aria-labelledby="scheduleTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="scheduleTitle">桃花岛影院今日排片时刻表</h2>
+        <p>下表为桃花岛影院 2026 年 12 月 3 日（周四）部分场次，实际余座以现场与选座页面为准。时段标注为影厅名称、场次时间与当前状态。</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <caption>桃花岛影城 · 2026-12-03 排片</caption>
+          <thead>
+            <tr>
+              <th scope="col">影片</th>
+              <th scope="col">影厅</th>
+              <th scope="col">场次时间</th>
+              <th scope="col">版本</th>
+              <th scope="col">状态</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>深海回声</td><td>IMAX 巨幕厅</td><td>10:20</td><td>IMAX 2D</td><td class="status soon">即将开放</td></tr>
+            <tr><td>深海回声</td><td>IMAX 巨幕厅</td><td>19:15</td><td>IMAX 2D</td><td class="status on">可购票</td></tr>
+            <tr><td>岛上的一家邮局</td><td>3 号激光厅</td><td>15:30</td><td>原声中字</td><td class="status on">可购票</td></tr>
+            <tr><td>云上小狐狸</td><td>亲子专区</td><td>09:30</td><td>2D 中文配音</td><td class="status on">可购票</td></tr>
+            <tr><td>第十三排观众</td><td>4 号激光厅</td><td>20:40</td><td>2D 原声</td><td class="status on">可购票</td></tr>
+            <tr><td>星海漂流记</td><td>巨幕厅</td><td>17:25</td><td>3D</td><td class="status on">可购票</td></tr>
+            <tr><td>灯塔之下</td><td>6 号小厅</td><td>19:50</td><td>2D</td><td class="status soon">即将开放</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- MEMBERSHIP -->
+  <section class="alt" id="membership" aria-labelledby="memberTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="memberTitle">桃花岛影院会员权益与购票服务</h2>
+        <p>桃花岛影城的会员体系围绕“少排队、看得清净、买得明白”设计。会员在购票、改签、选座与小食上有明确权益，同时提供完整的退改说明，避免临时行程变化带来的困扰。</p>
+      </div>
+      <div class="feature-grid">
+        <div class="feature">
+          <div class="ico" aria-hidden="true">🎟️</div>
+          <h3>优先选座</h3>
+          <p>会员可提前 48 小时锁定热门场次座位，周末黄金场次优先开放会员区，支持一次为同行 6 人连座锁定。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">💳</div>
+          <h3>会员日与储值</h3>
+          <p>每周二会员日享票价优惠，储值账户按消费累计积分，积分可兑换小食、升级影厅或抵扣部分票价。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">↩️</div>
+          <h3>透明退改</h3>
+          <p>开场前 2 小时可自助退改，观影券类产品在有效期内支持顺延。桃花岛影院在选座页面明示退改规则，不做隐藏条款。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">📞</div>
+          <h3>现场服务台</h3>
+          <p>大厅服务台提供失物登记、无障碍协助、眼镜清洁与团体票咨询。桃花岛影城团票支持 20 人以上预约与分场安排。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="newsTitle">桃花岛影城资讯与放映动态</h2>
+        <p>影城公告、设备维护、活动预告与片单调整会在此处更新。桃花岛影院建议观众在购票前查看当日公告，避免因设备检修导致场次调整。</p>
+      </div>
+      <div class="news">
+        <article>
+          <time datetime="2026-12-03">2026-12-03</time>
+          <h3>IMAX 厅完成年度校准</h3>
+          <p>桃花岛影院巨幕厅已完成光路与声场年度校准，本次校准后低亮度段落对比度提升，深夜场画面更稳定，黄金场次照常开放。</p>
+        </article>
+        <article>
+          <time datetime="2026-11-28">2026-11-28</time>
+          <h3>周四影迷专场增设技术导览</h3>
+          <p>影迷专场映前十分钟新增放映技术导览，介绍画幅、版本与音轨差异。桃花岛影城表示该环节将持续至年底，免费参与。</p>
+        </article>
+        <article>
+          <time datetime="2026-11-20">2026-11-20</time>
+          <h3>亲子专区座椅升级完成</h3>
+          <p>亲子专区完成座椅加宽与儿童加高垫更新，桃花岛影院周六上午动画专场继续保留微光模式与降噪音量设置。</p>
+        </article>
+        <article>
+          <time datetime="2026-11-12">2026-11-12</time>
+          <h3>私人影院包场开放周末预约</h3>
+          <p>私人影院包场时段增加周末午间与晚间两档，支持提前预约片单与饮品点单。桃花岛影城提醒包场需提前 7 天确认。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="alt" id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="faqTitle">桃花岛影院常见问题</h2>
+        <p>关于购票、选座、退改与现场服务的集中解答。若仍有疑问，可在影城服务台咨询现场工作人员。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">桃花岛影院几点开始营业？ <span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>影城工作日首场通常在 9:30 前后，周末提前至 9:00。具体开门时间随当日排片调整，建议以选座页面的首场时间为准。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">在线选座后还能改签吗？ <span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>开场前 2 小时可在订单页自助改签同价位场次，超出时间的订单需到现场服务台处理。桃花岛影院不额外收取改签手续费。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">儿童观影有身高限制吗？ <span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>1.2 米以下儿童可由家长陪同免票入场，但不单独占座。亲子动画专场建议提前选连座，方便照看孩子。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">私人影院包场如何预约？ <span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>包场需提前 7 天预约，可指定片源、饮品与布置需求。预约后可保留 24 小时确认期，确认后不支持退款，但可改期一次。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">影厅内可以带外带食物吗？ <span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可携带无明显气味的包装食品与密封饮料，不建议携带带壳、带骨或需现场加热的食物，以保持影厅环境整洁。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section aria-labelledby="ctaTitle">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2 id="ctaTitle">来桃花岛影院，选一个舒服的位置</h2>
+          <p>桃花岛影城每天更新排片，支持在线查看余座与影厅信息。无论是想看的首场，还是想包下整间私人影院过个纪念日，都可以在选座页面完成。</p>
+        </div>
+        <div class="cta-actions">
+          <button class="btn btn-primary" type="button" id="copyLinkBtn">复制本页链接</button>
+          <a class="btn btn-ghost" href="#schedule">查看排片</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>桃花岛影院</h3>
+        <p>桃花岛影城官方购票与资讯平台。8 个影厅、720 个座椅，覆盖 IMAX 巨幕、4K 激光与私人影院包场，为岛上观众提供稳定的观影体验。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul class="footer-links">
+          <li><a href="#repertoire">热映片单</a></li>
+          <li><a href="#halls">影厅特色</a></li>
+          <li><a href="#schedule">排片时刻</a></li>
+          <li><a href="#membership">会员权益</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>观众服务</h3>
+        <ul class="footer-links">
+          <li><a href="#news">影城资讯</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#spotlight">重点场次</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>到店信息</h3>
+        <p>地址：桃花岛核心商圈影城广场 3 层<br>营业：每日 09:00 — 次日 01:30<br>服务台：现场票务与团体预约</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 桃花岛影院 保留所有权利</span>
+      <span>桃花岛影城 · 在线选座 · 私人影院包场</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MovieTheater",
+  "name": "桃花岛影院",
+  "alternateName": "桃花岛影城",
+  "description": "桃花岛影院是桃花岛影城官方购票平台，提供IMAX影厅在线选座、激光放映、私人影院包场与会员日特惠。",
+  "url": "https://www.taohuadao-cinema.example/",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "桃花岛",
+    "streetAddress": "影城广场 3 层",
+    "addressCountry": "CN"
+  },
+  "openingHours": "Mo-Su 09:00-25:30",
+  "numberOfRooms": 8,
+  "maximumAttendeeCapacity": 720
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "桃花岛影院",
+  "url": "https://www.taohuadao-cinema.example/",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.taohuadao-cinema.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 导航高亮跟随 */
+  var navLinks = Array.prototype.slice.call(mainNav.querySelectorAll('a[href^="#"]'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  function highlight(){
+    var y = window.scrollY + 120, current = null;
+    sections.forEach(function(s){ if(s.offsetTop <= y) current = s; });
+    navLinks.forEach(function(a){
+      var href = a.getAttribute('href');
+      a.classList.toggle('is-active', current && href === '#' + current.id);
+    });
+  }
+  window.addEventListener('scroll', highlight, {passive:true});
+  highlight();
+
+  /* 筛选 + 搜索 */
+  var grid = document.getElementById('movieGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var emptyTip = document.getElementById('emptyTip');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var searchInput = document.getElementById('movieSearch');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = (card.dataset.tags || '').split(/\s+/);
+      var title = (card.dataset.title || '') + ' ' + (card.querySelector('h3') ? card.querySelector('h3').textContent : '');
+      var okTag = activeFilter === 'all' || tags.indexOf(activeFilter) !== -1;
+      var okKw = !kw || title.toLowerCase().indexOf(kw) !== -1;
+      var show = okTag && okKw;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.hidden = visible !== 0;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeFilter = chip.dataset.filter;
+      applyFilter();
+      toast('已筛选：' + (activeFilter === 'all' ? '全部影片' : activeFilter));
+    });
+  });
+
+  var searchBtn = document.getElementById('searchBtn');
+  function doSearch(){
+    applyFilter();
+    var kw = searchInput.value.trim();
+    toast(kw ? '正在查找“' + kw + '”相关场次' : '已显示全部影片');
+  }
+  searchBtn.addEventListener('click', doSearch);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 + 收藏 */
+  grid.addEventListener('click', function(e){
+    var btn = e.target.closest('button');
+    if(!btn) return;
+    if(btn.classList.contains('like-btn')){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      var cntEl = btn.querySelector('.cnt');
+      var n = parseInt(cntEl.textContent, 10);
+      cntEl.textContent = pressed ? n - 1 : n + 1;
+      btn.setAttribute('aria-pressed', pressed ? 'false' : 'true');
+      btn.firstChild.nodeValue = pressed ? '♥ 点赞 ' : '♥ 已赞 ';
+      toast(pressed ? '已取消点赞' : '点赞成功，感谢支持');
+    }
+    if(btn.classList.contains('fav-btn')){
+      var on = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', on ? 'false' : 'true');
+      btn.textContent = on ? '☆ 收藏' : '★ 已收藏';
+      toast(on ? '已取消收藏' : '已加入收藏片单');
+    }
+  });
+
+  /* FAQ 展开折叠 */
+  var faqList = document.getElementById('faqList');
+  faqList.addEventListener('click', function(e){
+    var q = e.target.closest('.faq-q');
+    if(!q) return;
+    var item = q.parentElement;
+    var isOpen = item.classList.contains('open');
+    Array.prototype.slice.call(faqList.querySelectorAll('.faq-item')).forEach(function(it){
+      it.classList.remove('open');
+      var btn = it.querySelector('.faq-q');
+      if(btn) btn.setAttribute('aria-expanded','false');
+    });
+    if(!isOpen){
+      item.classList.add('open');
+      q.setAttribute('aria-expanded','true');
+    }
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyLinkBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ toast('链接已复制，可分享给同行伙伴'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){
+        fallbackCopy(url); done();
+      });
+    } else {
+      fallbackCopy(url); done();
+    }
+  });
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text; ta.style.position = 'fixed'; ta.style.opacity = '0';
+    document.body.appendChild(ta); ta.select();
+    try{ document.execCommand('copy'); }catch(err){}
+    document.body.removeChild(ta);
+  }
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 480);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
